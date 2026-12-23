@@ -7,8 +7,11 @@ A卡着色器缓存清理工具
 可自定义清理早于多少天前未被调用过的文件
 
 使用方法：
+
 右键，选powershell运行
+
 输入天数
+
 回车
 
 <img width="1126" height="526" alt="0bd8ced6-49bf-4b82-b986-be1c973f2024" src="https://github.com/user-attachments/assets/62e11eb8-96c4-4033-a64e-202a7e311248" />
